@@ -1,0 +1,9 @@
+Config = {}
+Config.PlayerTexPath = "res/TestSprite02_Shading01_64.png"
+Config.PlayerWidth = 64
+Config.PlayerHeight = 64
+Config.PlayerRenderWidth = 256
+Config.PlayerRenderHeight = 256
+Config.PlayerFallModifier = 0.025000
+Config.PlayerStartX = 0.000000
+Config.PlayerStartY = 500.000000
