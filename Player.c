@@ -59,7 +59,7 @@ void Player_InitMulti(int player_count) {
 		for (int i = 0; i < Player_Count; i++) {
 			player_data[i].entitySprRect.w = 64;
 			player_data[i].entitySprRect.h = 64;
-			player_data[i].entityRenderRect.x = SDL_rand(MouseX) * SDL_GetTicks();
+			player_data[i].entityRenderRect.x = SDL_rand(MouseX);
 			player_data[i].entityRenderRect.y = SDL_rand(MouseY);
 			player_data[i].entityRenderRect.w = 256;
 			player_data[i].entityRenderRect.h = 256;
