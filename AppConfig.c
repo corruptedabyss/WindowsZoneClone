@@ -136,4 +136,4 @@ void Config_WriteToFile(AppConfig* app_cfg) {
 		//fprintf(Cfg_File,"Config = {}")
 		fclose(Cfg_File);
 	}
-}
+} //welcome to hell remember 5

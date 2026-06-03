@@ -34,7 +34,7 @@ void Player_Init() {
 	PlayerTest_Rect = calloc(UINT32_MAX, sizeof(SDL_FRect));
 #endif
 #if 0
-	for (int i = 1; i < 1000000-1; i++) {
+	for (int i = 1; i < 10-1; i++) {
 		Player_Rect[i].x = i*125;
 		Player_Rect[i].y = 0;
 		Player_Rect[i].w = 128;
@@ -54,7 +54,7 @@ void Player_Init() {
 void Player_InitMulti(int player_count) {
 	SDL_GetMouseState(&MouseX, &MouseY);
 	//if (player_count < MAX_PLAYERS ) {
-		Player_Count = player_count ;
+		Player_Count = player_count;
 		player_data = calloc(player_count , sizeof(EntityData));
 		for (int i = 0; i < Player_Count; i++) {
 			player_data[i].entitySprRect.w = 64;

@@ -44,6 +44,7 @@ void Entity_CreateTexture(EntityData* entity,const char* tex_name) {
 	}
 	entity->entityTex = SDL_CreateTextureFromSurface(Main_Renderer, entity_sw_tex);
 	if (entity->entityTex == NULL) {
+		SDL_Log(SDL_GetError());
 		return;
 	}
 	//entity->entityTex 

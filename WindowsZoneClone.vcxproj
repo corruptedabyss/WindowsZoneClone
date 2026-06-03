@@ -103,6 +103,7 @@
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="AppConfig.c" />
+    <ClCompile Include="EnemyTest.c" />
     <ClCompile Include="Entity.c" />
     <ClCompile Include="GuiRenderer.c" />
     <ClCompile Include="Main.c" />
