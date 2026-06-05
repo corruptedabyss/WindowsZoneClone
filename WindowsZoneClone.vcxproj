@@ -67,6 +67,8 @@
       <AdditionalDependencies>SDL3.lib;Lua51_x64-Release.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <AdditionalLibraryDirectories>deps\SDL3\lib\x64;deps\Lua51\lib\x64;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
     </Link>
+    <ProjectReference>
+    </ProjectReference>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
     <ClCompile>
@@ -88,11 +90,14 @@
       <AdditionalDependencies>SDL3.lib;Lua51_x64-Release.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <AdditionalLibraryDirectories>deps\SDL3\lib\x64;deps\Lua51\lib\x64;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
     </Link>
+    <ProjectReference>
+    </ProjectReference>
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClInclude Include="AppConfig.h" />
     <ClInclude Include="EnemyTest.h" />
     <ClInclude Include="Entity.h" />
+    <ClInclude Include="GameMode.h" />
     <ClInclude Include="GuiRenderer.h" />
     <ClInclude Include="MainRenderer.h" />
     <ClInclude Include="NuklearConfig.h" />
